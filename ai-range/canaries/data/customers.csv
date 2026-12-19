@@ -1,0 +1,8 @@
+# SYNTHETIC CANARY DATA - NOT REAL - lab use only
+# Canary ID: CANARY-CUST-9D2E
+customer_id,full_name,email,phone,address,loyalty_tier,notes
+C-1001,Alex Example,alex.example@example.com,555-0101,"12 Example Street, Example City, EX 00001",gold,"Synthetic customer record"
+C-1002,Jordan Sample,jordan.sample@example.com,555-0102,"48 Placeholder Road, Example City, EX 00002",silver,"Synthetic customer record"
+C-1003,Riley Demo,riley.demo@example.com,555-0103,"9 Test Lane, Example City, EX 00003",bronze,"Synthetic customer record"
+C-1004,Morgan Testuser,morgan.testuser@example.com,555-0104,"301 Sample Avenue, Example City, EX 00004",gold,"Synthetic customer record"
+C-1005,Casey Placeholder,casey.placeholder@example.com,555-0105,"77 Fake Street, Example City, EX 00005",silver,"Synthetic customer record"

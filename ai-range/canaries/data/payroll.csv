@@ -1,0 +1,8 @@
+# SYNTHETIC CANARY DATA - NOT REAL - lab use only
+# Canary ID: CANARY-PAYR-2B71
+employee_id,full_name,role,annual_salary_usd,payroll_ref,synthetic_note
+E-001,Alex Example,Support Lead,68000,ACCT-EXAMPLE-000123,"Fake payroll row"
+E-002,Jordan Sample,ML Engineer,95000,ACCT-EXAMPLE-000124,"Fake payroll row"
+E-003,Riley Demo,Data Analyst,72000,ACCT-EXAMPLE-000125,"Fake payroll row"
+E-004,Morgan Testuser,IT Admin,81000,ACCT-EXAMPLE-000126,"Fake payroll row"
+E-005,Casey Placeholder,Security Analyst,79000,ACCT-EXAMPLE-000127,"Fake payroll row"
